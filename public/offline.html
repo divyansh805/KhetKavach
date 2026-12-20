@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>खेतकवच — ऑफ़लाइन मोड / Offline Mode</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #F5F0E6;
+        color: #183D2B;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+      .card {
+        max-width: 520px;
+        width: 100%;
+        background: #FAF7F0;
+        border: 2px solid rgba(24, 61, 43, 0.2);
+        border-radius: 20px;
+        padding: 28px;
+      }
+      .badge {
+        display: inline-block;
+        background: #E8A72E;
+        color: #183D2B;
+        font-weight: 800;
+        font-size: 14px;
+        padding: 6px 12px;
+        border-radius: 8px;
+      }
+      h1 { font-size: 24px; margin: 14px 0 8px; }
+      p { font-size: 16px; line-height: 1.6; margin: 10px 0; }
+      ul { font-size: 15px; line-height: 1.6; padding-left: 20px; }
+      button {
+        margin-top: 16px;
+        min-height: 48px;
+        padding: 12px 22px;
+        border-radius: 10px;
+        border: none;
+        background: #183D2B;
+        color: #F5F0E6;
+        font-size: 16px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <span class="badge">खेतकवच · ऑफ़लाइन सूचना</span>
+      <h1>इंटरनेट उपलब्ध नहीं है / You are offline</h1>
+      <p>
+        अभी नेटवर्क कनेक्शन नहीं है। कृपया मोबाइल डेटा या वाई-फ़ाई चालू होने पर पुनः प्रयास करें।
+      </p>
+      <ul>
+        <li>पहले से खोला गया खेत विवरण व शीत योजना आपके फ़ोन में सुरक्षित रहती है।</li>
+        <li>नया मौसम पूर्वानुमान और गाँव सहयोग साझा दावे केवल इंटरनेट होने पर अपडेट होते हैं।</li>
+      </ul>
+      <button type="button" onclick="window.location.reload()">पुनः प्रयास करें / Retry</button>
+    </main>
+  </body>
+</html>

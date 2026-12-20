@@ -1,0 +1,14 @@
+{
+  "listings": [],
+  "shortages": [],
+  "matches": [],
+  "transfers": [],
+  "updatedAt": "2026-12-18T10:25:54.055Z",
+  "persistenceDisclosure": {
+    "mode": "single-instance-json-store",
+    "storagePathLabel": "/data/village-store.json",
+    "en": "Shared village listings and claims persist on this single Express server (/data/village-store.json) with serialized write locking and idempotency checks. Multi-instance cloud deployment requires PostgreSQL or DynamoDB.",
+    "hi": "गाँव सहयोग की सूची और दावे इस एकल सर्वर के सुरक्षित भंडार (/data/village-store.json) पर क्रमागत लॉक के साथ सहेजे जाते हैं। बहु-सर्वर विस्तार के लिए PostgreSQL या DynamoDB डेटाबेस आवश्यक होगा।"
+  },
+  "idempotencyLog": {}
+}

@@ -1,0 +1,6 @@
+{
+  "name": "KhetKavach — Winter Protection & Farm Resource Planner",
+  "description": "Winter-specific farm protection and decision-support platform helping Indian farmers prioritize crop protection, livestock care, and limited farm resources.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
